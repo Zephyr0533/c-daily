@@ -153,14 +153,29 @@ void FreeAll() {
 /* ==================== 4. 学生业务逻辑 ==================== */
 /* ==================== 5. 文件存储 ==================== */
 /* ==================== 6. 界面与输入 ==================== */
-/* ==================== 7. main ==================== */
-static void show_title(const char *title) {
+static void ShowTitle(const char *title) {
     printf("\n----- %s -----\n", title);
 }
+static void PrintMenu(void) {
+    printf("\n========== 学生成绩管理系统 ==========\n");
+    printf("1. 添加学生\n");
+    printf("2. 删除学生\n");
+    printf("3. 修改学生\n");
+    printf("4. 按学号查询\n");
+    printf("5. 按姓名查询\n");
+    printf("6. 显示全部学生\n");
+    printf("7. 排序\n");
+    printf("8. 统计信息\n");
+    printf("9. 保存到文件\n");
+    printf("0. 退出\n");
+    printf("=====================================\n");
+    printf("请选择：");
+}
+/* ==================== 7. main ==================== */
 
 int main(void) {
     SetConsoleOutputCP(65001);   // 控制台切到 UTF-8
     SetConsoleCP(65001);
-
+    PrintMenu();
     return 0;
 }
