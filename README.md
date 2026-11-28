@@ -16,7 +16,7 @@
 ## 📚 每日进度 / 实验记录
 
 
-*   **[2026-11-28]** 新增了冒泡排序代码 `src/linked_list.c` `src/helloworld.c`，测试通过。
+*   **[2026-11-28]** 新增了 `src/linked_list.c` `src/helloworld.c`，测试通过。
 
 ## 💡 避坑与备忘录
 
