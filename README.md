@@ -16,11 +16,11 @@
 ## 📚 每日进度 / 实验记录
 
 
-*   **[2026-11-28]** 新增了 `src/linked_list.c` `src/helloworld.c`，测试通过。
+*   **[2026-11-28]** 新增了 `src/linked_list.c` `src/helloworld.c` `src/student_score.c`，测试通过。
 
 ## 💡 避坑与备忘录
 
-
+- [ ] **未完成**：尽可能继续完善`src/student_score.c`。
 - [x] **路径不要带空格**：C 语言编译寻址极其敏感，工程路径中绝对不要出现空格。
 - [x] **配置 Git Ignore**：`.exe` 编译产物和 `.vscode` 本地配置不应被提交到仓库。
 - [x] **Code Runner 报错 WinMain**：是因为代码里缺少 `int main()` 函数。
