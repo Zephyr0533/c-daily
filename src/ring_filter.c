@@ -40,7 +40,7 @@ int ring_buffer_read(RingBuffer* rb, int* out_value) {
 void ring_buffer_print(RingBuffer* rb) {
     printf("Current data (oldest -> newest): ");
     for (int i = rb->read_index; i != rb->write_index; i = (i + 1) % BUFFER_SIZE) {
-        printf("%d ", rb->buffer[i]);
+        printf("%3d ", rb->buffer[i]);
     }
     printf("\n");
 }
@@ -79,9 +79,9 @@ int main(void) {
         average = total / count;
 
         for (int k = rb.read_index; k != rb.write_index; k = (k + 1) % BUFFER_SIZE) {
-            printf("%d ", rb.buffer[k]);
+            printf("%3d ", rb.buffer[k]);
         }
-        printf(" Average: %d\n", average);
+        printf(" Average: %3d\n", average);
     }
 
     return 0;
